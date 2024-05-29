@@ -21,7 +21,6 @@
 ### 🔧 트러블슈팅
 - [무한스크롤 페이지네이션](https://github.com/Team-Weather/flutter-wea-co/wiki/%EB%AC%B4%ED%95%9C%EC%8A%A4%ED%81%AC%EB%A1%A4%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98)
 - [날씨 관련해서 로컬, 원격 데이터 받아오거나 갱신 시점, UI표시 등등]()
-- [Github Action CI]()
 
 ### ☑️ CI
 - [Github Action CI]()
