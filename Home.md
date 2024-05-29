@@ -15,7 +15,7 @@
 
 ### 📜 기술 문서
 - [아키텍처](https://github.com/Team-Weather/flutter-wea-co/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
-- [라이브러리](https://github.com/Team-Weather/flutter-wea-co/wiki/%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EC%82%AC%EC%9A%A9-%EA%B4%80%EB%A0%A8)
+- [라이브러리](https://github.com/Team-Weather/flutter-wea-co/wiki/%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC)
 - [유닛 테스트](https://github.com/Team-Weather/flutter-wea-co/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C#%EB%84%88%EC%9D%98-%EB%82%A0%EC%94%A8%EB%8A%94-%ED%8C%80-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8)
 
 ### 🔧 트러블슈팅
