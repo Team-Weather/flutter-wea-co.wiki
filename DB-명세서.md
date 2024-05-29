@@ -1,5 +1,3 @@
-# DB 명세서
-
 ## Remote
 
 - ERD
