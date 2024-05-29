@@ -19,7 +19,7 @@
 - [기술 특장점1]()
 
 ### 🔧 troubleshooting
-- [무한 스크롤 페이지네이션]()
+- [무한스크롤 페이지네이션](https://github.com/Team-Weather/flutter-wea-co/wiki/%EB%AC%B4%ED%95%9C%EC%8A%A4%ED%81%AC%EB%A1%A4%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98)
 - [Github Action CI]()
 - [Github Action CI]()
 
