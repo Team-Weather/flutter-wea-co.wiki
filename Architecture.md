@@ -8,10 +8,6 @@
 
 - Get It
 
-### 디렉토리 구조
-
-레이어 → 도메인
-
 ### Domain Interface
 
 ```dart
