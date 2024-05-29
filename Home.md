@@ -18,6 +18,11 @@
 - [기술 특장점2]()
 - [기술 특장점1]()
 
+### 🔧 troubleshooting
+- [무한 스크롤 페이지네이션]()
+- [Github Action CI]()
+- [Github Action CI]()
+
 ### ☑️ CI
 - [Github Action CI]()
 
