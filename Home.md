@@ -11,7 +11,7 @@
 - [아키텍처](https://github.com/Team-Weather/flutter-wea-co/wiki/Architecture)
 
 ### ⛔ 개발 규칙
-- [코드 & 커밋 메세지 컨벤션]()
+- [코드 & 커밋 메세지 컨벤션](https://github.com/Team-Weather/flutter-wea-co/wiki/%EC%BD%94%EB%93%9C-&-%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%84%B8%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 📜 기술 문서
 - [아키텍처](https://github.com/Team-Weather/flutter-wea-co/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
