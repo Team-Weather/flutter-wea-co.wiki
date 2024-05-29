@@ -15,7 +15,7 @@
 
 ### 📜 기술 문서
 - [아키텍처](https://github.com/Team-Weather/flutter-wea-co/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
-- [기술 특장점2]()
+- [라이브러리](https://github.com/Team-Weather/flutter-wea-co/wiki/%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EC%82%AC%EC%9A%A9-%EA%B4%80%EB%A0%A8)
 - [기술 특장점1]()
 
 ### 🔧 트러블슈팅
