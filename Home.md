@@ -7,7 +7,7 @@
 - [그라운드 룰](https://github.com/Team-Weather/flutter-wea-co/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
 ### 🏗️ 설계
 - [라이브러리 조사]()
-- [DB 명세서 / Data 모델링]()
+- [DB 명세서 / Data 모델링](https://github.com/Team-Weather/flutter-wea-co/wiki/DB-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [Architecture]()
 
 ### ⛔ 개발 규칙
