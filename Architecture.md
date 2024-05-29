@@ -1,3 +1,7 @@
+
+![image](https://github.com/Team-Weather/flutter-wea-co/assets/67893559/cd7e0432-230a-4495-8ef0-edebc0c5a40a)
+
+
 ### 디자인 패턴
 
 - MVVM Pattern (View - ViewModel - Model)
