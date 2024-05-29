@@ -14,7 +14,7 @@
 - [코드 & 커밋 메세지 컨벤션]()
 
 ### 📜 기술 문서
-- [기술 특장점1]()
+- [아키텍처](https://github.com/Team-Weather/flutter-wea-co/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 - [기술 특장점2]()
 - [기술 특장점1]()
 
