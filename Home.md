@@ -8,7 +8,7 @@
 ### 🏗️ 설계
 - [라이브러리 조사]()
 - [DB 명세서 / Data 모델링](https://github.com/Team-Weather/flutter-wea-co/wiki/DB-%EB%AA%85%EC%84%B8%EC%84%9C)
-- [Architecture](https://github.com/Team-Weather/flutter-wea-co/wiki/Architecture)
+- [아키텍처](https://github.com/Team-Weather/flutter-wea-co/wiki/Architecture)
 
 ### ⛔ 개발 규칙
 - [코드 & 커밋 메세지 컨벤션]()
