@@ -23,7 +23,7 @@
 - [날씨 관련해서 로컬, 원격 데이터 받아오거나 갱신 시점, UI표시 등등]()
 
 ### ☑️ CI
-- [Github Action CI]()
+- [Github Action CI](https://github.com/Team-Weather/flutter-wea-co/wiki/CI)
 
 
 ### 📝 스크럼 기록 / 스프린트 계획 / 주간 회고
