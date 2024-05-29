@@ -4,7 +4,7 @@
 - [기술 Feature 리스트](https://docs.google.com/spreadsheets/d/1ForA9xsWrhVjrOyOdWzXEQp2DQOvumYF4yAePRX_xlM/edit#gid=1705278728)
 - [Data Flow / 시나리오](https://docs.google.com/presentation/d/198OUVKDQUJd4CWe9PRcIKPQM0ZdA8I6e/edit#slide=id.p1)
 ### 👥 그라운드 룰
-- [그라운드 룰]()
+- [그라운드 룰](https://github.com/Team-Weather/flutter-wea-co/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
 ### 🏗️ 설계
 - [라이브러리 조사]()
 - [DB 명세서 / Data 모델링]()
