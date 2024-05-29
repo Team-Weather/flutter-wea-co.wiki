@@ -1,9 +1,8 @@
 
 ### 🖌️ 기획서
-- [디자인 명세서]()
-- [기능적 요구사항 명세서]()
-- [기술 Feature 리스트]()
-- [Data Flow / 시나리오]()
+- [디자인 명세서](https://www.figma.com/design/Vc19ROSlO71nIha98XK2sa/%EC%84%B1%EC%A2%85%ED%98%B8's-team-library?node-id=442-3)
+- [기술 Feature 리스트](https://docs.google.com/spreadsheets/d/1ForA9xsWrhVjrOyOdWzXEQp2DQOvumYF4yAePRX_xlM/edit#gid=1705278728)
+- [Data Flow / 시나리오](https://docs.google.com/presentation/d/198OUVKDQUJd4CWe9PRcIKPQM0ZdA8I6e/edit#slide=id.p1)
 ### 👥 그라운드 룰
 - [그라운드 룰]()
 ### 🏗️ 설계
